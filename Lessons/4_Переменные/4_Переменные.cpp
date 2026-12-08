@@ -2,8 +2,8 @@
  * Author: Nikolay Dvurechensky
  * Site: https://dvurechensky.pro/
  * Gmail: dvurechenskysoft@gmail.com
- * Last Updated: 07 декабря 2026 11:49:06
- * Version: 1.0.476
+ * Last Updated: 08 декабря 2026 11:22:31
+ * Version: 1.0.477
  */
 
 // 4_Переменные.cpp : Этот файл содержит функцию "main". Здесь начинается и заканчивается выполнение программы.
