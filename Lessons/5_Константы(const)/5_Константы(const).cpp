@@ -2,8 +2,8 @@
  * Author: Nikolay Dvurechensky
  * Site: https://dvurechensky.pro/
  * Gmail: dvurechenskysoft@gmail.com
- * Last Updated: 18 декабря 2026 06:50:51
- * Version: 1.0.487
+ * Last Updated: 19 декабря 2026 06:50:54
+ * Version: 1.0.488
  */
 
 // 5_Константы(const).cpp : Этот файл содержит функцию "main". Здесь начинается и заканчивается выполнение программы.
